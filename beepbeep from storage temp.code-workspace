@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../../../Desktop/beepbeep from storage temp"
+		},
+		{
+			"path": "."
+		},
+		{
+			"name": "Board Filesystem",
+			"uri": "pico:"
+		}
+	],
+	"settings": {
+		"python.languageServer": "Pylance",
+		"python.analysis.diagnosticSeverityOverrides": {
+			"reportMissingModuleSource": "none",
+			"reportShadowedImports": "none"
+		},
+		"circuitpython.board.version": null
+	}
+}

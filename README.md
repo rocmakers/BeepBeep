@@ -47,4 +47,6 @@ The first step is to install Micropython onto your ESP32 board. A full tutorial 
 
 5. Update `config.py` with the correct config for your setup, then connect to the board and upload the project using the VS Code extension [MicroPico](https://marketplace.visualstudio.com/items?itemName=paulober.pico-w-go). The extension was designed for Raspberry Pi Pico boards and has experimental ESP32-S3 support.
 
-   Install MicroPico if prompted by VS Code, connect the board over USB, then run **MicroPico: Upload Project to Board** from the Command Palette. If the board is not detected automatically, use **MicroPico: Switch Board** to select its serial port. The project's `.vscode/settings.json` configures the files and folders excluded from uploads; `config.py` is intentionally included even though Git ignores it.
+   Install MicroPico if prompted by VS Code, connect the board over USB, then run **MicroPico: Upload Project to Board** from the Command Palette or use **Upload Project** in the status bar. The project is configured to soft-reset after upload, which starts `boot.py` and then `main.py` from flash. Do not use **Run Current File on Board** for this project; that command streams the file through the REPL and may fail with a large `main.py`.
+
+   If the board is not detected automatically, use **MicroPico: Switch Board** to select its serial port. The project's `.vscode/settings.json` configures the files and folders excluded from uploads; `config.py` is intentionally included even though Git ignores it.

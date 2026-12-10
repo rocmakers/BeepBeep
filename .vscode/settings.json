@@ -44,5 +44,13 @@
         "micropython-i2c-lcd/setup.py",
         "micropython-i2c-lcd/sdist_upip.py",
         "micropython-i2c-lcd/LICENSE.txt"
+    ],
+    "micropico.softResetAfterUpload": true,
+    "micropico.statusbarButtons": [
+        "status",
+        "stop",
+        "uploadproject",
+        "softreset",
+        "togglepicowfs"
     ]
 }
